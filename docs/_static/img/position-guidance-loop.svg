@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1210 420" font-family="ABBvoice, Lato, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#262626">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#262626"/>
+    </marker>
+  </defs>
+  <rect width="1210" height="420" fill="#fff"/>
+  <rect x="10" y="10" width="420" height="400" rx="6" fill="#f0f0f0"/>
+  <rect x="572" y="10" width="482" height="400" rx="6" fill="#f0f0f0"/>
+  <g transform="translate(21.7,17.4) scale(0.087)" fill="none" stroke="#262626" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="110" y="110" width="380" height="320" rx="22"/>
+    <rect x="165" y="165" width="270" height="210" rx="6"/>
+    <path d="M60,440 H540 V470 Q540,500 510,500 H90 Q60,500 60,470 Z"/>
+    <path d="M250,440 V456 H350 V440"/>
+  </g>
+  <text x="84" y="54" font-weight="700">External equipment</text>
+  <path transform="translate(583.2,23.9) scale(0.087)" fill="#262626" fill-rule="evenodd" d="M103.5,572.1C99.1,570.1 91.5,562.4 90.0,558.4C89.4,557.0 89.0,552.4 89.0,548.1C89.0,531.4 87.6,528.5 75.6,520.7C73.0,518.9 69.4,515.5 67.6,513.2L64.5,508.8L64.2,276.7C64.0,23.9 63.6,40.3 69.5,32.6C75.0,25.4 54.6,26.0 298.2,26.0C508.4,26.0 517.7,26.1 521.5,27.9C526.7,30.2 533.6,37.8 535.0,42.7C535.8,45.4 536.0,110.1 535.8,277.7L535.5,508.8L532.4,513.2C530.6,515.5 527.0,518.9 524.4,520.7C512.4,528.5 511.0,531.4 511.0,548.1C511.0,557.6 510.3,559.7 504.8,565.6C496.3,574.8 517.9,574.0 300.0,574.0C115.7,574.0 107.3,573.9 103.5,572.1Z M482.5,549.8C488.7,547.0 490.1,535.4 485.1,529.8L482.2,526.5L300.0,526.5L117.8,526.5L114.9,529.8C110.0,535.3 111.2,546.3 117.1,549.6C120.4,551.5 478.5,551.7 482.5,549.8Z M508.0,498.5C510.0,497.5 511.3,495.7 512.0,493.2C512.8,490.6 513.0,425.9 512.8,272.2L512.5,54.8L509.2,51.9L506.0,49.0L475.9,49.0C442.9,49.0 441.5,49.2 438.5,55.0C437.2,57.6 437.0,82.8 437.0,274.3L437.0,490.7L439.1,493.4C442.9,498.3 444.0,498.5 471.5,499.0C485.8,499.3 499.2,499.7 501.3,499.8C503.4,499.9 506.4,499.3 508.0,498.5Z M407.5,496.8C414.0,493.3 413.5,510.8 413.5,273.6C413.5,38.1 413.9,54.8 407.7,51.0C404.6,49.0 401.2,49.0 249.3,49.0L94.0,49.0L90.8,51.9L87.5,54.8L87.5,274.3L87.5,493.8L89.9,496.4L92.4,499.0L248.4,498.8C391.8,498.5 404.7,498.4 407.5,496.8Z M133.1,384.7C131.8,384.1 129.7,382.2 128.6,380.7C125.4,376.4 125.3,287.5 128.5,282.3C132.6,275.4 140.5,274.7 146.1,280.6L148.5,283.2L148.8,330.1C149.1,382.1 149.2,381.3 142.6,384.4C138.5,386.3 136.3,386.4 133.1,384.7Z M471.1,235.7C462.9,232.8 461.8,218.7 469.6,215.1C480.4,210.2 489.9,220.3 484.9,231.3C483.0,235.6 476.6,237.6 471.1,235.7Z M469.3,184.8C464.6,182.5 462.9,175.2 465.6,169.4C467.6,165.2 470.1,163.7 475.2,163.7C482.7,163.7 486.0,167.3 486.0,175.6C486.0,184.0 477.4,188.7 469.3,184.8Z M469.0,134.7C463.3,131.8 462.1,122.1 466.9,116.8C470.9,112.3 479.5,112.0 483.7,116.3C488.0,120.5 487.7,129.1 483.2,133.1C479.6,136.3 473.6,137.0 469.0,134.7Z"/>
+  <text x="644" y="54" font-weight="700">Robot Controller</text>
+  <rect x="24" y="96" width="176" height="300" rx="4" fill="#fff" stroke="#262626" stroke-width="2"/>
+  <text x="112" y="126" font-weight="700" text-anchor="middle">External</text>
+  <text x="112" y="146" font-weight="700" text-anchor="middle">application</text>
+  <rect x="32" y="208" width="160" height="24" rx="2" fill="#f0f0f0"/>
+  <text x="112.0" y="224" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" text-anchor="middle">setReference()</text>
+  <rect x="32" y="318" width="160" height="24" rx="2" fill="#f0f0f0"/>
+  <text x="112.0" y="334" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="12" text-anchor="middle">waitForNextFeedback()</text>
+  <rect x="240" y="96" width="176" height="300" rx="4" fill="#fff" stroke="#262626" stroke-width="2"/>
+  <text x="328" y="126" font-weight="700" text-anchor="middle">RobotDriver</text>
+  <rect x="256" y="176" width="144" height="88" rx="2" fill="#d2d2d2" stroke="#262626" stroke-width="2"/>
+  <text x="328" y="216" font-size="14" font-weight="700" text-anchor="middle">Latest</text>
+  <text x="328" y="234" font-size="14" font-weight="700" text-anchor="middle">reference</text>
+  <rect x="256" y="296" width="144" height="88" rx="2" fill="#d2d2d2" stroke="#262626" stroke-width="2"/>
+  <text x="328" y="336" font-size="14" font-weight="700" text-anchor="middle">Latest</text>
+  <text x="328" y="354" font-size="14" font-weight="700" text-anchor="middle">feedback</text>
+  <path d="M192,220 L254,220" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M256,330 L194,330" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="500" y="78" font-weight="700" text-anchor="middle">UDP</text>
+  <g transform="translate(500,114)">
+    <path d="M-17.22,-8.03 A19,19 0 0 1 9.50,-16.45" fill="none" stroke="#ff000f" stroke-width="3.5"/>
+    <path d="M19.03,-10.95 L13.00,-22.52 L6.00,-10.39 Z" fill="#ff000f"/>
+    <path d="M17.22,8.03 A19,19 0 0 1 -9.50,16.45" fill="none" stroke="#ff000f" stroke-width="3.5"/>
+    <path d="M-19.03,10.95 L-13.00,22.52 L-6.00,10.39 Z" fill="#ff000f"/>
+  </g>
+  <text x="500" y="154" font-size="13" text-anchor="middle" fill="#6e6e6e">every 4 ms</text>
+  <rect x="598" y="146" width="312" height="150" rx="4" fill="none" stroke="#6e6e6e" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="610" y="166" font-size="13" font-style="italic" fill="#6e6e6e">Guidance</text>
+  <circle cx="626" cy="250" r="13" fill="#fff" stroke="#262626" stroke-width="2"/>
+  <line x1="602" y1="240" x2="610" y2="240" stroke="#262626" stroke-width="2"/>
+  <line x1="606" y1="236" x2="606" y2="244" stroke="#262626" stroke-width="2"/>
+  <line x1="610" y1="274" x2="618" y2="274" stroke="#262626" stroke-width="2"/>
+  <rect x="658" y="225" width="84" height="50" rx="4" fill="#fff" stroke="#262626" stroke-width="2"/>
+  <text x="700.0" y="246.16666666666666" font-size="14" font-weight="700" text-anchor="middle">Position</text>
+  <text x="700.0" y="263.16666666666663" font-size="14" font-weight="700" text-anchor="middle">gain</text>
+  <circle cx="776" cy="250" r="13" fill="#fff" stroke="#262626" stroke-width="2"/>
+  <line x1="752" y1="240" x2="760" y2="240" stroke="#262626" stroke-width="2"/>
+  <line x1="756" y1="236" x2="756" y2="244" stroke="#262626" stroke-width="2"/>
+  <line x1="784" y1="228" x2="792" y2="228" stroke="#262626" stroke-width="2"/>
+  <line x1="788" y1="224" x2="788" y2="232" stroke="#262626" stroke-width="2"/>
+  <rect x="810" y="225" width="84" height="50" rx="4" fill="#fff" stroke="#262626" stroke-width="2"/>
+  <text x="852.0" y="246.16666666666666" font-size="14" font-weight="700" text-anchor="middle">Low-pass</text>
+  <text x="852.0" y="263.16666666666663" font-size="14" font-weight="700" text-anchor="middle">filter</text>
+  <path d="M400,250 L611,250" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="500" y="242" font-size="13" text-anchor="middle" fill="#6e6e6e">Position</text>
+  <path d="M400,190 L776,190 L776,235" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="500" y="182" font-size="13" text-anchor="middle" fill="#6e6e6e">Velocity</text>
+  <path d="M640,250 L656,250" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M744,250 L761,250" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M790,250 L808,250" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="920" y="200" width="88" height="110" rx="4" fill="#fff" stroke="#262626" stroke-width="2"/>
+  <text x="964" y="222" font-size="14" font-weight="700" text-anchor="middle">Motion</text>
+  <text x="964" y="239" font-size="14" font-weight="700" text-anchor="middle">Control</text>
+  <g transform="translate(120,0)">
+    <g stroke="#262626" stroke-width="2" fill="#fff" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="816" y="256" width="40" height="36" rx="2"/>
+    <rect x="856" y="264" width="7" height="20" rx="1"/>
+    <line x1="863" y1="274" x2="875" y2="274"/>
+    <line x1="826" y1="265" x2="826" y2="283"/>
+    <line x1="835" y1="265" x2="835" y2="283"/>
+    <line x1="844" y1="265" x2="844" y2="283"/>
+  </g>
+  </g>
+  <path d="M896,255 L918,255" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <g transform="translate(150,0)">
+    <path d="M858,290 C876,290 870,358 902,358 H974 C985,358 985,350 985,338" fill="none" stroke="#6e6e6e" stroke-width="3"/>
+    <path transform="translate(912,222) scale(0.2)" fill="#262626" fill-rule="evenodd" d="M463.3,572.0C460.5,570.4 457.0,567.5 455.6,565.7C450.0,558.3 450.0,558.6 450.0,511.8L450.0,468.5L452.9,462.5C454.5,459.2 457.8,453.8 460.3,450.6C465.1,444.3 467.5,437.5 470.6,422.1C472.7,411.4 472.1,405.3 468.1,396.3C465.8,390.9 464.6,386.1 463.5,377.6C461.9,364.0 464.1,369.5 422.0,276.0C416.9,264.7 410.1,249.4 406.8,242.0C403.5,234.6 399.1,224.7 397.0,220.0C377.0,175.6 369.0,157.7 362.7,143.1C358.8,134.1 353.0,127.6 347.5,126.1C342.4,124.7 306.8,124.7 301.8,126.0C294.2,128.1 292.8,130.4 273.6,169.0C263.5,189.2 254.4,207.0 253.3,208.6C252.2,210.2 249.6,214.7 247.7,218.6C243.4,227.2 183.5,327.3 174.4,341.1C166.7,352.8 159.9,359.1 150.0,363.9C142.6,367.4 142.3,367.5 129.9,367.5C115.0,367.5 113.9,368.0 111.3,376.9C108.9,385.4 102.7,398.1 99.1,402.3C97.3,404.3 92.8,407.5 89.1,409.2C79.8,413.8 59.1,414.1 49.9,409.8C39.0,404.8 33.0,397.0 27.6,380.8L25.0,373.1L25.0,314.9C25.0,248.2 24.6,251.6 34.2,244.0C41.1,238.5 43.8,238.0 69.0,238.0C93.9,238.0 95.9,238.3 103.6,243.6C110.4,248.3 114.3,248.5 118.0,244.3C126.2,235.1 162.1,171.9 186.2,124.3C211.0,75.3 215.7,67.4 223.7,60.8C243.4,44.7 259.8,33.0 269.0,28.6L275.5,25.5L323.0,24.9C372.5,24.2 379.9,24.6 391.0,28.5C406.0,33.8 417.6,46.4 422.7,63.0C425.3,71.7 429.6,82.2 439.3,103.5C451.0,129.3 460.1,149.3 468.5,167.5C473.3,177.9 479.2,190.8 481.5,196.0C486.5,207.1 502.8,242.9 516.0,271.5C521.1,282.5 526.5,294.5 528.1,298.2C534.8,313.8 543.4,330.9 547.9,337.9C562.7,361.1 565.1,379.0 555.9,398.4C551.9,406.9 552.1,412.7 556.9,432.3C560.5,446.7 561.2,448.6 565.2,453.7C567.5,456.7 570.6,460.8 572.0,462.8L574.5,466.3L574.8,510.4C575.1,560.0 575.2,559.5 567.9,567.0C560.0,575.1 561.2,575.0 512.0,575.0L468.5,575.0L463.3,572.0Z M546.7,546.7L549.5,544.0L549.8,514.0C550.2,471.9 553.1,475.0 512.4,475.0C481.5,475.0 479.5,475.4 476.6,481.5C474.3,486.2 474.2,538.2 476.5,543.6C479.0,549.7 480.7,550.0 514.2,549.7L544.0,549.5L546.7,546.7Z M528.9,447.2C531.2,445.4 531.5,444.6 531.5,438.7C531.5,426.9 527.6,424.0 511.8,424.0C499.5,424.0 496.3,425.6 494.2,432.8C490.1,446.4 494.9,450.2 515.4,449.6C524.3,449.3 526.7,448.9 528.9,447.2Z M520.8,397.5C537.8,390.4 541.4,367.2 527.2,356.3C509.9,343.1 485.1,358.2 489.1,379.4C491.8,393.6 507.9,402.8 520.8,397.5Z M78.3,384.0C86.3,378.5 88.5,370.7 87.7,350.0C87.1,333.3 83.7,318.9 79.7,315.4C74.6,311.0 58.3,311.1 53.2,315.5L50.5,317.8L50.2,343.9C49.9,368.6 50.0,370.2 52.0,374.9C56.9,386.3 68.9,390.4 78.3,384.0Z M141.0,340.5C147.3,337.3 154.5,326.5 188.2,270.3C226.2,207.0 228.0,203.7 228.0,196.9C228.0,170.2 199.9,162.4 184.3,184.8C178.1,193.5 114.1,300.5 111.9,305.8C107.7,315.4 110.2,329.7 117.1,336.2C123.7,342.5 133.7,344.3 141.0,340.5Z M487.8,332.1C489.8,331.1 494.8,329.3 498.8,328.1C512.3,324.0 512.2,323.6 495.9,287.9C489.7,274.5 482.8,259.2 480.5,254.0C478.1,248.8 474.3,240.4 472.0,235.5C469.7,230.6 466.1,222.7 464.0,218.0C462.0,213.3 456.3,200.9 451.5,190.5C446.7,180.1 438.3,161.6 432.8,149.5C414.6,109.1 413.9,108.3 402.8,115.6C400.7,116.9 396.5,119.1 393.5,120.5C389.1,122.4 387.6,123.7 386.5,126.4C384.6,130.9 385.3,133.0 397.0,159.0C420.3,210.9 433.5,240.4 440.0,255.0C442.1,259.7 445.9,268.2 448.5,274.0C453.4,284.9 458.0,295.1 464.8,310.6C475.6,335.0 477.9,337.1 487.8,332.1Z M83.3,285.7C88.5,282.3 89.1,271.6 84.5,266.2C82.2,263.5 82.0,263.5 69.0,263.5L55.8,263.5L52.9,266.8C46.7,273.8 49.9,285.3 58.6,287.1C65.3,288.5 80.4,287.6 83.3,285.7Z M250.2,157.2C251.6,155.7 257.5,145.0 263.3,133.4C278.6,102.9 281.2,100.8 307.2,100.0C326.9,99.4 327.7,98.9 327.1,88.2C326.6,80.0 326.6,70.8 327.1,61.3C327.7,50.2 328.4,50.5 302.1,50.5L280.3,50.5L275.3,53.6C266.4,59.2 239.5,79.7 236.2,83.5C231.4,88.9 209.0,134.2 209.0,138.3C209.0,142.5 210.9,144.3 219.1,147.6C226.7,150.7 233.2,154.1 237.9,157.5C242.5,160.9 246.9,160.8 250.2,157.2Z M381.4,97.6C394.4,93.7 402.9,76.7 397.4,65.7C391.0,52.9 377.3,48.2 364.8,54.3C338.6,67.1 353.5,106.0 381.4,97.6Z"/>
+    <text x="975" y="384" font-weight="700" text-anchor="middle">Robot</text>
+  </g>
+  <path d="M940,310 L940,330 L626,330 L626,265" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="783" y="322" font-size="13" text-anchor="middle" fill="#6e6e6e">measured position</text>
+  <path d="M988,310 L988,376 L402,376" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="530" y="368" font-size="13" text-anchor="middle" fill="#6e6e6e">Measured position</text>
+  <circle cx="446" cy="354" r="10" fill="#ff000f"/>
+  <text x="446" y="358.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+  <circle cx="222" cy="306" r="10" fill="#ff000f"/>
+  <text x="222" y="310.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+  <circle cx="222" cy="196" r="10" fill="#ff000f"/>
+  <text x="222" y="200.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+  <circle cx="452" cy="218" r="10" fill="#ff000f"/>
+  <text x="452" y="222.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+  <circle cx="700" cy="206" r="10" fill="#ff000f"/>
+  <text x="700" y="210.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+</svg>

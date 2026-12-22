@@ -1,0 +1,5 @@
+sphinx
+abb-robotics-docs-theme @ git+https://github.com/ABB-Robotics/abb_robotics_docs_common@v0.2.0
+sphinx-design        # tabs, cards
+sphinx-copybutton
+myst-parser          # only to ingest existing .md; new pages are .rst

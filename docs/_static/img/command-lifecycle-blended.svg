@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 550" font-family="ABBvoice, Lato, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#262626">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#262626"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="550" fill="#fff"/>
+
+  <!-- Panels: where each participant runs -->
+  <rect x="10" y="10" width="570" height="530" rx="6" fill="#f0f0f0"/>
+  <rect x="620" y="10" width="370" height="530" rx="6" fill="#f0f0f0"/>
+  <!-- Laptop icon, drawn to match the ABB icon set -->
+  <g transform="translate(21.7,17.4) scale(0.087)" fill="none" stroke="#262626" stroke-width="22" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="110" y="110" width="380" height="320" rx="22"/>
+    <rect x="165" y="165" width="270" height="210" rx="6"/>
+    <path d="M60,440 H540 V470 Q540,500 510,500 H90 Q60,500 60,470 Z"/>
+    <path d="M250,440 V456 H350 V440"/>
+  </g>
+  <text x="84" y="54" font-weight="700">External equipment</text>
+  <!-- OmniCore controller icon, traced from the ABB icon -->
+  <path transform="translate(631.2,23.9) scale(0.087)" fill="#262626" fill-rule="evenodd" d="M103.5,572.1C99.1,570.1 91.5,562.4 90.0,558.4C89.4,557.0 89.0,552.4 89.0,548.1C89.0,531.4 87.6,528.5 75.6,520.7C73.0,518.9 69.4,515.5 67.6,513.2L64.5,508.8L64.2,276.7C64.0,23.9 63.6,40.3 69.5,32.6C75.0,25.4 54.6,26.0 298.2,26.0C508.4,26.0 517.7,26.1 521.5,27.9C526.7,30.2 533.6,37.8 535.0,42.7C535.8,45.4 536.0,110.1 535.8,277.7L535.5,508.8L532.4,513.2C530.6,515.5 527.0,518.9 524.4,520.7C512.4,528.5 511.0,531.4 511.0,548.1C511.0,557.6 510.3,559.7 504.8,565.6C496.3,574.8 517.9,574.0 300.0,574.0C115.7,574.0 107.3,573.9 103.5,572.1Z M482.5,549.8C488.7,547.0 490.1,535.4 485.1,529.8L482.2,526.5L300.0,526.5L117.8,526.5L114.9,529.8C110.0,535.3 111.2,546.3 117.1,549.6C120.4,551.5 478.5,551.7 482.5,549.8Z M508.0,498.5C510.0,497.5 511.3,495.7 512.0,493.2C512.8,490.6 513.0,425.9 512.8,272.2L512.5,54.8L509.2,51.9L506.0,49.0L475.9,49.0C442.9,49.0 441.5,49.2 438.5,55.0C437.2,57.6 437.0,82.8 437.0,274.3L437.0,490.7L439.1,493.4C442.9,498.3 444.0,498.5 471.5,499.0C485.8,499.3 499.2,499.7 501.3,499.8C503.4,499.9 506.4,499.3 508.0,498.5Z M407.5,496.8C414.0,493.3 413.5,510.8 413.5,273.6C413.5,38.1 413.9,54.8 407.7,51.0C404.6,49.0 401.2,49.0 249.3,49.0L94.0,49.0L90.8,51.9L87.5,54.8L87.5,274.3L87.5,493.8L89.9,496.4L92.4,499.0L248.4,498.8C391.8,498.5 404.7,498.4 407.5,496.8Z M133.1,384.7C131.8,384.1 129.7,382.2 128.6,380.7C125.4,376.4 125.3,287.5 128.5,282.3C132.6,275.4 140.5,274.7 146.1,280.6L148.5,283.2L148.8,330.1C149.1,382.1 149.2,381.3 142.6,384.4C138.5,386.3 136.3,386.4 133.1,384.7Z M471.1,235.7C462.9,232.8 461.8,218.7 469.6,215.1C480.4,210.2 489.9,220.3 484.9,231.3C483.0,235.6 476.6,237.6 471.1,235.7Z M469.3,184.8C464.6,182.5 462.9,175.2 465.6,169.4C467.6,165.2 470.1,163.7 475.2,163.7C482.7,163.7 486.0,167.3 486.0,175.6C486.0,184.0 477.4,188.7 469.3,184.8Z M469.0,134.7C463.3,131.8 462.1,122.1 466.9,116.8C470.9,112.3 479.5,112.0 483.7,116.3C488.0,120.5 487.7,129.1 483.2,133.1C479.6,136.3 473.6,137.0 469.0,134.7Z"/>
+  <text x="692" y="54" font-weight="700">Robot Controller</text>
+
+  <!-- Participants and lifelines -->
+  <g fill="#fff" stroke="#262626" stroke-width="2">
+    <rect x="30" y="80" width="180" height="36" rx="4"/>
+    <rect x="240" y="80" width="150" height="36" rx="4"/>
+    <rect x="420" y="80" width="140" height="36" rx="4"/>
+    <rect x="700" y="80" width="210" height="36" rx="4"/>
+  </g>
+  <g font-weight="700" text-anchor="middle" font-size="15">
+    <text x="120" y="104">External application</text>
+    <text x="315" y="104">Future</text>
+    <text x="490" y="104">RobotDriver</text>
+    <text x="805" y="104">EGMC</text>
+  </g>
+  <g stroke="#a9a9a9" stroke-width="2">
+    <line x1="120" y1="116" x2="120" y2="525"/>
+    <line x1="315" y1="116" x2="315" y2="525"/>
+    <line x1="490" y1="116" x2="490" y2="525"/>
+    <line x1="805" y1="116" x2="805" y2="525"/>
+  </g>
+
+  <!-- Cycle marker -->
+  <g transform="translate(662,156)">
+    <path d="M-12.94,-6.03 A14,14 0 0 1 7.00,-12.12" fill="none" stroke="#ff000f" stroke-width="3" stroke-linecap="butt"/>
+    <path d="M14.27,-8.25 L10.00,-16.80 L4.80,-7.80 Z" fill="#ff000f"/>
+    <path d="M12.94,6.03 A14,14 0 0 1 -7.00,12.12" fill="none" stroke="#ff000f" stroke-width="3" stroke-linecap="butt"/>
+    <path d="M-14.27,8.25 L-10.00,16.80 L-4.80,7.80 Z" fill="#ff000f"/>
+  </g>
+  <text x="686" y="152" font-size="13" fill="#6e6e6e">one reply</text>
+  <text x="686" y="169" font-size="13" fill="#6e6e6e">every 10 ms</text>
+
+  <rect x="114" y="150" width="12" height="200" fill="#d2d2d2" stroke="#262626" stroke-width="1.5"/>
+  <text x="106" y="254" font-size="12" fill="#6e6e6e" text-anchor="end">blocked</text>
+  <circle cx="150" cy="137" r="10" fill="#ff000f"/>
+  <text x="150" y="141.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+  <line x1="120" y1="150" x2="488" y2="150" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="166" y="142" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13">moveL(..., z10)</text>
+  <line x1="490" y1="176" x2="367" y2="176" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="265" y="163" width="100" height="26" rx="2" fill="#fff" stroke="#262626" stroke-width="2"/>
+  <text x="315" y="181" font-size="13" font-weight="700" text-anchor="middle">Queued</text>
+  <circle cx="520" cy="212" r="10" fill="#ff000f"/>
+  <text x="520" y="216.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+  <line x1="490" y1="225" x2="803" y2="225" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="536" y="217" font-size="13">sends the move</text>
+  <circle cx="520" cy="247" r="10" fill="#ff000f"/>
+  <text x="520" y="251.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+  <line x1="805" y1="260" x2="492" y2="260" stroke="#262626" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="536" y="252" font-size="13">Buffered</text>
+  <line x1="490" y1="260" x2="367" y2="260" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="265" y="247" width="100" height="26" rx="2" fill="#fff" stroke="#262626" stroke-width="2"/>
+  <text x="315" y="265" font-size="13" font-weight="700" text-anchor="middle">Buffered</text>
+  <line x1="805" y1="305" x2="492" y2="305" stroke="#262626" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="510" y="297" font-size="13">In planner</text>
+  <line x1="490" y1="305" x2="367" y2="305" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="265" y="292" width="100" height="26" rx="2" fill="#fff" stroke="#262626" stroke-width="2"/>
+  <text x="315" y="310" font-size="13" font-weight="700" text-anchor="middle">In planner</text>
+  <circle cx="150" cy="337" r="10" fill="#ff000f"/>
+  <text x="150" y="341.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+  <line x1="490" y1="350" x2="122" y2="350" stroke="#262626" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="166" y="343" font-size="13" fill="#6e6e6e">returns the future</text>
+  <line x1="805" y1="395" x2="492" y2="395" stroke="#262626" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="510" y="387" font-size="13">Active</text>
+  <line x1="490" y1="395" x2="367" y2="395" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="265" y="382" width="100" height="26" rx="2" fill="#fff" stroke="#262626" stroke-width="2"/>
+  <text x="315" y="400" font-size="13" font-weight="700" text-anchor="middle">Active</text>
+  <g fill="#6e6e6e"><circle cx="650" cy="412" r="2.5"/><circle cx="650" cy="421" r="2.5"/><circle cx="650" cy="430" r="2.5"/></g>
+  <circle cx="520" cy="452" r="10" fill="#ff000f"/>
+  <text x="520" y="456.5" font-size="12" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+  <line x1="805" y1="465" x2="492" y2="465" stroke="#262626" stroke-width="2" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+  <text x="536" y="457" font-size="13">Done</text>
+  <line x1="490" y1="465" x2="367" y2="465" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="265" y="452" width="100" height="26" rx="2" fill="#fff" stroke="#007a33" stroke-width="2.5"/>
+  <path d="M276,465 l5,5 l10,-10" fill="none" stroke="#007a33" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="322" y="470" font-size="13" font-weight="700" text-anchor="middle">Done</text>
+</svg>

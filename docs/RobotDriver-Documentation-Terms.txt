@@ -1,0 +1,108 @@
+OmniCore RobotDriver Documentation Terms
+
+Version 1.1 — 15 December 2026
+
+These terms apply to OmniCore RobotDriver documentation identified as covered by
+them. ABB Robotics Sweden AB, registration number 559536-5015, 721 71 Västerås,
+Sweden ("ABB Robotics"), grants you a non-exclusive, royalty-free permission,
+subject to these terms, to access, download and make reasonable copies of the
+documentation to develop, test, integrate, operate and maintain RobotDriver
+applications, and to prepare and submit proposed corrections. ABB Robotics and
+its licensors retain ownership of the documentation. Rights not expressly granted
+are reserved.
+
+For these terms, documentation includes text, diagrams, images, videos and
+documentation source files, including downloadable versions, expressly identified
+as covered by these terms on the official RobotDriver documentation site or
+designated repository. These terms apply independently of the proprietary
+RobotDriver EULA. You may access the documentation without accepting that EULA;
+use or redistribution of the proprietary library remains subject to its own
+applicable terms. Retain applicable copyright, attribution and licence notices
+and these terms in permitted copies, including local working copies and material
+supplied to others.
+
+Integrators may give their customers the instructions and excerpts, including
+translations, needed to install, operate and maintain the RobotDriver
+applications they deliver. Those customers may use and reasonably copy that
+material for those purposes under these terms. Integrators must pass on these
+terms, retain applicable notices and relevant safety instructions, clearly
+identify any changes or translations they make and not imply ABB Robotics
+endorsement. Changes or translations must not omit or alter the meaning of
+relevant safety instructions. This permission does not allow general
+republication of the documentation.
+
+You may create and modify a public fork of the documentation source using
+GitHub’s built-in fork feature, make local working copies and submit proposed
+corrections through pull requests to ABB Robotics. Modified forks must be clearly
+marked as unofficial and retain applicable notices and these terms. This
+permission does not extend to publishing a separate documentation site or mirror.
+Except as permitted above, redistribution of original or modified documentation,
+including republication, mirroring and distribution of translations, requires
+prior written permission from ABB Robotics Sweden AB at the address above.
+Nothing in these terms limits mandatory legal rights or permissions under
+applicable platform terms. No trademark or logo rights are granted except to
+retain required notices or as permitted by applicable law to identify the source
+without implying endorsement.
+
+These terms do not limit rights under Apache License 2.0 for material identified
+as covered by that license, including marked code snippets, configuration files
+and examples. Third-party material remains subject to its applicable terms, and
+proprietary RobotDriver binaries remain governed by the applicable EULA. These
+terms do not grant rights to the proprietary RobotDriver implementation.
+
+Use the official documentation applicable to your RobotDriver version and follow
+relevant product instructions and safety information. Modified copies, forks and
+translations are not official ABB Robotics documentation. The documentation does
+not replace the assessment, testing and validation needed for a particular
+application or make the RobotDriver library a safety component.
+
+To the maximum extent permitted by applicable law, the documentation is provided
+"as is" and "as available", without express, implied or statutory warranties,
+including as to accuracy, completeness or fitness for a particular purpose.
+Nothing in these terms excludes or limits liability for fraud, willful misconduct
+or gross negligence, or any liability, statutory obligation or right that cannot
+lawfully be excluded or limited.
+
+Subject to the mandatory liabilities and rights preserved above and to the
+maximum extent permitted by applicable law, ABB Robotics and its affiliates,
+personnel and licensors are not liable for loss of profit, revenue, business,
+anticipated savings or goodwill; business interruption; loss or corruption of
+data; or indirect, consequential, special, incidental or punitive loss arising
+out of or relating to these terms or access to, use of or inability to use the
+documentation. ABB Robotics’ aggregate liability arising out of or relating to
+these terms or the documentation, under any legal theory including contract, tort
+or negligence, will not exceed USD 50. These terms do not vary express
+obligations or agreed liability allocations under a separate agreement governing
+the relevant product or service.
+
+ABB Robotics may correct, update, replace or withdraw documentation or change its
+publication arrangements. Publication does not create an additional commitment
+to provide support, updates or continuous website availability. This does not
+limit mandatory legal duties or express commitments under an applicable separate
+agreement. Revised terms may be published for future documentation releases;
+publication alone does not amend permissions already granted for existing copies.
+Use the instructions applicable to the version installed and any relevant safety
+or security advisories.
+
+If you materially breach these terms, ABB Robotics may terminate the affected
+permissions by notice if you fail to remedy the breach within 30 days after
+notice, or immediately if the breach cannot be remedied or continued exercise of
+those permissions would be unlawful or create a material and immediate safety or
+security risk. On termination, cease the affected copying, modification and
+distribution and remove unauthorised publications under your control. You may
+retain and use copies reasonably needed for safe operation, maintenance or legal
+compliance, without further redistribution except as required by law. Termination
+affecting you does not itself end the permissions of compliant downstream
+recipients. Rights under separate licences, mandatory law and applicable platform
+terms remain unaffected. Ownership, applicable restrictions, warranty
+disclaimers, liability limitations and dispute provisions survive to the extent
+relevant.
+
+These terms are governed by Swiss substantive law, excluding its conflict-of-law
+rules. Disputes arising out of or relating to these terms, including their
+formation, validity, breach or termination, will be finally settled under the
+Swiss Arbitration Centre’s Swiss Rules of International Arbitration in effect
+when proceedings commence. There will be one arbitrator, the seat will be Zurich,
+Switzerland and the language will be English. Either party may seek interim
+protective relief from a competent court. Mandatory applicable law remains
+unaffected

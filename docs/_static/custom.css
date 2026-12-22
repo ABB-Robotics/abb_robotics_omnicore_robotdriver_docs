@@ -1,0 +1,112 @@
+.wy-nav-content-wrap .wy-nav-content {
+  max-width: 800px;
+}
+
+/* The theme's margin: auto on centered elements removes the space below a centered figure. Restore
+   the theme's figure spacing, so the text that follows doesn't read as a caption. */
+.rst-content figure.align-center,
+.rst-content div.figure.align-center {
+  margin-bottom: 24px;
+}
+
+/* Center figure captions under the image, with some space between them. */
+.rst-content figure figcaption,
+.rst-content div.figure p.caption {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.rst-content .workcell-overview,
+.rst-content .motion-comparison {
+  max-width: 828px;
+  margin-inline: auto;
+}
+
+.rst-content .workcell-overview img,
+.rst-content .motion-comparison img {
+  display: block;
+  width: 100%;
+}
+
+.rst-content .motion-comparison .rubric {
+  margin-bottom: 0;
+}
+
+/* Keep example videos smaller than the text column and center them, so the code stays in view. The
+   video fills the figure, so narrow screens still get the full width. */
+.rst-content figure.video {
+  max-width: 480px;
+  margin: 0 auto 24px;
+}
+
+/* Space numbered steps in a tab like the steps in the tab next to it, which often hold code blocks.
+   Sphinx renders a list of one-sentence items as compact, with no space between them. */
+.rst-content .sd-tab-content ol.simple > li + li {
+  margin-top: 12px;
+}
+
+/* The theme keeps table rows on one line and scrolls wide tables, but lets inline code wrap, which
+   breaks a row after a code span. Keep code in tables on the same line. */
+.rst-content .wy-table-responsive table td code.literal {
+  white-space: nowrap;
+}
+
+#supported-platforms tbody th.stub {
+  text-align: left;
+}
+
+/* Command states, such as :state:`Done`, look like the state boxes in the diagrams. */
+.rst-content .state {
+  display: inline-block;
+  padding: 0 0.4em;
+  border: 1.5px solid #262626;
+  border-radius: 2px;
+  background: #fff;
+  font-weight: 700;
+  font-size: 0.9em;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+
+/* Tables with long sentences opt in to wrapping with :class: wrap, instead of scrolling sideways. */
+.rst-content table.wrap td {
+  white-space: normal;
+  vertical-align: top;
+}
+
+/* No space after the last paragraph or list in a wrapping table cell. */
+.rst-content table.wrap td > :last-child {
+  margin-bottom: 0;
+}
+
+/* Sidebar section captions, such as Overview and Examples, sit on a band lighter than the sidebar,
+   so the sections stand out. It is halfway between the sidebar grey and the hover grey, so a
+   caption doesn't look like a hovered link. The theme's stylesheet loads after this one, so the
+   rule names the sidebar too, to win over its caption color. */
+.wy-nav-side .wy-menu-vertical p.caption {
+  background: color-mix(in srgb, var(--abb-gray-01), var(--abb-gray-02));
+  color: var(--abb-white);
+}
+
+/* The fixed Read the Docs picker covers the bottom of the scrollable sidebar. Reserve its
+   collapsed height (43px) plus 2px so the last link can scroll fully above it. */
+body:has(> .rst-versions) .wy-nav-side {
+  padding-bottom: 45px;
+}
+
+/* Screenshots opt in to a thin border with :class: screenshot, so their edges show against the
+   page. Diagrams are left without one. Their figures opt in with :figclass: screenshot, for space
+   above, since a figure that follows a list otherwise sits close under it. */
+.rst-content img.screenshot {
+  border: 1px solid var(--abb-gray-04);
+}
+
+.rst-content figure.screenshot {
+  margin-top: 24px;
+}
+
+/* sphinx-design draws a line under each tab's content, which reads as a rule before the next
+   heading. Keep only the line under the tab labels. */
+.rst-content .sd-tab-content {
+  box-shadow: 0 -0.0625rem var(--sd-color-tabs-overline);
+}

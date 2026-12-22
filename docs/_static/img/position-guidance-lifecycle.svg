@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1210 430" font-family="ABBvoice, Lato, 'Helvetica Neue', Arial, sans-serif" font-size="16" fill="#262626">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#262626"/>
+    </marker>
+  </defs>
+  <rect width="1210" height="430" fill="#fff"/>
+  <rect x="10" y="10" width="1190" height="410" rx="6" fill="#f0f0f0"/>
+  <rect x="670" y="130" width="520" height="280" rx="4" fill="none" stroke="#6e6e6e" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="684" y="152" font-size="13" font-weight="700" fill="#6e6e6e">Run in progress</text>
+  <rect x="30" y="170" width="170" height="70" rx="4" fill="#fff" stroke="#262626" stroke-width="2"/>
+  <text x="115" y="211" font-weight="700" text-anchor="middle">Not activated</text>
+  <rect x="360" y="170" width="170" height="70" rx="4" fill="#fff" stroke="#262626" stroke-width="2"/>
+  <text x="445" y="211" font-weight="700" text-anchor="middle">Stopped</text>
+  <rect x="690" y="170" width="170" height="70" rx="4" fill="#fff" stroke="#262626" stroke-width="2"/>
+  <text x="775" y="211" font-weight="700" text-anchor="middle">Pending</text>
+  <rect x="1000" y="170" width="170" height="70" rx="4" fill="#fff" stroke="#262626" stroke-width="2"/>
+  <text x="1085" y="211" font-weight="700" text-anchor="middle">Running</text>
+  <rect x="1000" y="320" width="170" height="70" rx="4" fill="#fff" stroke="#262626" stroke-width="2"/>
+  <text x="1085" y="361" font-weight="700" text-anchor="middle">RAPID Paused</text>
+  <path d="M200,205 L358,205" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="280" y="195" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" text-anchor="middle">activate...Guidance()</text>
+  <path d="M530,205 L688,205" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="610" y="195" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" text-anchor="middle">run()</text>
+  <path d="M860,205 L998,205" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="929" y="195" font-size="13" text-anchor="middle" fill="#6e6e6e">Reported running</text>
+  <path d="M670,300 L445,300 L445,242" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="558" y="320" font-family="Consolas, 'DejaVu Sans Mono', monospace" font-size="13" text-anchor="middle">stop()</text>
+  <text x="558" y="338" font-size="13" text-anchor="middle" fill="#6e6e6e">No feedback for 200 ms</text>
+  <path d="M1085,170 L1085,40 L85,40 L85,168" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="585" y="32" font-size="13" text-anchor="middle" fill="#6e6e6e">No reference for 1 s, motion supervision</text>
+  <path d="M930,130 L930,80 L145,80 L145,168" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="537" y="72" font-size="13" text-anchor="middle" fill="#6e6e6e">EGMC deactivated</text>
+  <path d="M1085,240 L1085,318" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="1077" y="284" font-size="13" text-anchor="end" fill="#6e6e6e">RAPID program stops</text>
+  <path d="M1000,355 L775,355 L775,242" fill="none" stroke="#262626" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="888" y="347" font-size="13" text-anchor="middle" fill="#6e6e6e">RAPID program starts</text>
+</svg>
