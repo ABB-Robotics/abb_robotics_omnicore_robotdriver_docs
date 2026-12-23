@@ -88,10 +88,9 @@
   color: var(--abb-white);
 }
 
-/* The fixed Read the Docs picker covers the bottom of the scrollable sidebar. Reserve its
-   collapsed height (43px) plus 2px so the last link can scroll fully above it. */
-body:has(> .rst-versions) .wy-nav-side {
-  padding-bottom: 45px;
+/* Hide the floating menu that Read the Docs adds. conf.py hides the one in the sidebar. */
+readthedocs-flyout {
+  display: none;
 }
 
 /* Screenshots opt in to a thin border with :class: screenshot, so their edges show against the

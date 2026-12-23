@@ -51,6 +51,8 @@ exclude_patterns = [
 # The shared ABB Robotics theme sets the logo, colours, footer and sidebar options.
 html_theme = "abb_robotics"
 html_title = "OmniCore™ RobotDriver"
+# Hide the sidebar version menu: there is one version, and its project links are private.
+html_theme_options = {"flyout_display": "hidden"}
 templates_path = ["_templates"]
 
 # Matches UR: hide the "View page source" link and the Sphinx footer credit.
